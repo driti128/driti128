@@ -7,7 +7,7 @@ Here are some ideas to get you started:
 
 ## Hi there 👋
 
-- 🔭 I’m currently working on Air Quality Monitoring System using IoT
+- 🔭 I’m currently working on Air Quality Monitoring System 
 - 🌱 I’m currently learning VLSI Design and Embedded Systems
 - 👯 I’m looking to collaborate on VLSI and Embedded projects
 - 🤔 I’m looking for help with FPGA and advanced Verilog
