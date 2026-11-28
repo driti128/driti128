@@ -10,11 +10,10 @@
 
 ## ⚡ Right now
 
-- 🔭 Building an **Air Quality Monitoring System**: an Arduino with an MQ135 sensor that reads the air and raises an alarm
-- 🧪 Scaling my **low-power ALU** from 2 bits to 4 bits, transistor by transistor in Cadence Virtuoso
+- 🧪 Scaling my **low-power ALU** from 2 bits to 4 bits, transistor by transistor in Cadence Virtuoso: a 4 × 4 array multiplier, a restoring divider and the same three isolation and power-gating versions
 - 🚀 Next up: a **5-stage RV32I RISC-V core**, taken from RTL all the way to GDS with Xcelium, Genus and Innovus
 
-<img src="assets/journey.svg" alt="Journey: a synchronous FIFO, a CMOS ring oscillator, radar signal processing and a transistor-level ALU are done; the air-quality monitor and the 4-bit ALU are in progress; a RISC-V core from RTL to GDS is next" width="100%">
+<img src="assets/journey.svg" alt="Journey: a synchronous FIFO, a CMOS ring oscillator, an air-quality monitor, radar signal processing and a transistor-level ALU are done; the 4-bit ALU is in progress; a RISC-V core from RTL to GDS is next" width="100%">
 
 ## 🏆 Featured project
 
