@@ -4,7 +4,7 @@
 
 <a href="mailto:drithimacherla@gmail.com"><img src="https://img.shields.io/badge/Email-drithimacherla%40gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"></a>
 <a href="https://github.com/driti128/Low-Power-ALU"><img src="https://img.shields.io/badge/Featured-Low--Power%20ALU-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Featured project"></a>
-<img src="https://img.shields.io/badge/Pronouns-he%2Fhim-34d399?style=for-the-badge&labelColor=0d1117" alt="Pronouns he/him">
+<img src="https://img.shields.io/badge/Pronouns-he%2Fhim-34d399?style=for-the-badge&labelColor=0d1117" alt="Pronouns she/her">
 
 </div>
 
